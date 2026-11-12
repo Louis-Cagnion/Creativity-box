@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+
+        function decompte(nb) {
+            console.log(nb)
+            if (nb > 1)
+            {
+                setTimeout(() => {
+                    decompte(nb - 1);
+                }, 1000);
+            }
+        }
+
+        decompte(3);
+        /*const phrase = `L’entourage du roi de France est moins hiérarchisé qu’ailleurs. Dans les rangs règne une confusion inconnue des cours européennes où, remarque le futur Louis XVI, « tout est mieux réglé ». Le parlement de Paris est plus ordonné que la demeure du roi ! Aussi les prétentions demeurent-elles vives à la cour, les querelles de préséance fréquentes. Les enfants de France entendent être distingués des princes du sang, ceux-ci se gardent d’être confondus avec les ducs, qui eux-mêmes veillent à rester séparés des gentilshommes.
+
+Une épaule avancée, une traîne trop longtemps portée suffisent à indigner le courtisan sourcilleux. Le moindre manquement aux règles peut dégénérer en querelle. Chacun sait aujourd’hui que l’usage des robes à paniers a modifié le profil des sièges ; mais on ignore peut-être qu’il a aussi affecté le protocole et préoccupé le premier ministre du royaume1.`
+
+        const countFrequency = (phrase) => {
+            const regex = /[0-9,.;:!?()\-«»]/g
+            let mots = phrase.toLowerCase().replace(regex, '').split(/\s+/)
+            let f = {}
+            for (let mot of mots) {
+                if (f[mot] === undefined) {
+                    f[mot] = 0
+                }
+                f[mot]++;
+            }
+            const fArray = []
+            for (let k in f) {
+                fArray.push({
+                    word: k,
+                    count: f[k]
+                })
+            }
+            return fArray.sort((a, b) => b.count - a.count)
+        }
+
+        const frequence = countFrequency(phrase)
+        console.log(frequence)*/
+        /* const students = [
+            {
+                name: 'John',
+                notes: [1, 20, 18, 19, 12]
+            },
+            {
+                name: 'Jane',
+                notes: [17, 18, 20, 13, 15]
+            },
+            {
+                name: 'Sophie',
+                notes: [7, 12, 14, 15, 13]
+            },
+            {
+                name: 'Marc',
+                notes: [2, 3, 5, 8, 9]
+            },
+            {
+                name: 'John',
+                notes: [18, 17, 18, 19, 12]
+            },
+        ]
+
+        function Mean(notes) {
+            let total = 0
+            for (let note of notes) {
+                total += note
+            }
+            return total / notes.length
+        }
+        const compareFn = (a, b) => {
+            return b.moyenne - a.moyenne
+        }
+
+        for (let s of students) {
+            n = s.notes
+            s['moyenne'] = Mean(n)
+            s['pire'] = Math.min(...n)
+            s['meilleure'] = Math.max(...n)
+        }
+        students.sort(compareFn)
+        console.log(`top 3 des etudiants :`)
+        for (i = 0; i < 3; i++) {
+            s = students[i];
+            suffix = i === 0 ? 'er' : 'eme'
+            console.log(`${i + 1}${suffix} : ${s.name} avec ${s.moyenne} de moyenne`)
+        }
+        console.log(students) */
+
+        /* function isPalindrome (s) {
+            s = s.toLowerCase()
+            return s === s.split("").reverse().join("")
+        }
+
+        const words = {
+            kayak: true,
+            SOS: true,
+            Kayak: true,
+            Bonjour: false,
+        }
+
+        for (let word in words) {
+            if (isPalindrome(word) !== words[word]) {
+                console.log(`isPalindrome(${word}) aurait du renvoyer ${words[word]}`)
+            }
+            else {
+                console.log(`isPalindrome(${word}) a bien renvoyer ${words[word]}`)
+            }
+        } */
+    </script>
+</head>
+<body>
+    
+</body>
+</html>
