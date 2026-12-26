@@ -18,7 +18,7 @@ static void alive(int signum) { (void)signum; }
 
 int main(int ac, char **av) {
 	if (ac < 3)
-		return fprintf(stderr, "Usage: ./delai <secondes> <commande> [arguments...]");
+		return fprintf(stderr, "Usage: ./ft_timeout <secondes> <commande> [arguments...]");
 
 	int status;
 	pid_t child_pid = fork();
